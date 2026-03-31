@@ -1,0 +1,206 @@
+// Portfolio data structure for Thai Thien Thuan
+export const portfolioData = {
+  personal: {
+    name: "Thái Thiên Thuận",
+    role: "Full-stack Developer Intern",
+    email: "thaithienthuan.wo@gmail.com",
+    phone: "0349371989",
+    location: "Lái Thiêu, Tp. Hồ Chí Minh",
+    bio_en:
+      "4th year Software Engineering student with full-stack web development focus. Experienced in building real products with React, Next.js, Node.js, Express, and MySQL. Passionate about map-centric applications, real-time systems, and scalable architectures.",
+    bio_vi:
+      "Sinh viên năm 4 ngành Công nghệ phần mềm, định hướng Full-stack Web Developer. Có kinh nghiệm xây dựng sản phẩm thực tế với React, Next.js, Node.js, Express và MySQL; quen với tích hợp OAuth, bản đồ, thanh toán và realtime.",
+    slogan: "Steady Horizon, Resilient Motion",
+    slogan_vi: "Tầm nhìn vững chắc, tiến bước bền bỉ",
+    github: "https://github.com/ThaiThienThuan",
+    linkedin: "https://www.linkedin.com/in/thu%E1%BA%ADn-th%C3%A1i-thi%C3%AAn-234215321/",
+    zalo: "0349371989",
+  },
+  skills: {
+    frontend: {
+      en: "React, Next.js, TypeScript, Tailwind CSS",
+      vi: "React, Next.js, TypeScript, Tailwind CSS",
+    },
+    backend: {
+      en: "Node.js, Express, REST API, JWT, Socket.IO",
+      vi: "Node.js, Express, REST API, JWT, Socket.IO",
+    },
+    database: {
+      en: "MySQL, Firebase, Firestore",
+      vi: "MySQL, Firebase, Firestore",
+    },
+    tools: {
+      en: "Git, Postman, VS Code, Developer Tools",
+      vi: "Git, Postman, VS Code, Developer Tools",
+    },
+    integrations: {
+      en: "Google OAuth, Google Maps API, MoMo, Cloudinary",
+      vi: "Google OAuth, Google Maps API, MoMo, Cloudinary",
+    },
+  },
+  education: {
+    degree_en: "Bachelor of Information Technology - Software Engineering",
+    degree_vi: "Thạc sĩ Công nghệ Thông tin - Công nghệ Phần mềm",
+    school: "HUTECH - Trường Đại học Công nghệ Tp. Hồ Chí Minh",
+    period: "2022-2026",
+    gpa: "3.55 / 4.0",
+    focus_en: "Full-stack Web Development",
+    focus_vi: "Phát triển Web Full-stack",
+  },
+  certificates: [
+    {
+      id: "toeic",
+      name: "TOEIC Listening & Reading",
+      score: "860",
+      listening: "475",
+      reading: "385",
+      total: "860",
+      date: "2026-03-12",
+      validUntil: "2028-03-12",
+      image: "/certificates/toeic.png",
+      en: "TOEIC Listening & Reading 860",
+      vi: "TOEIC L/R 860",
+    },
+    {
+      id: "cisco1",
+      name: "JavaScript Essential 1",
+      issuer: "Cisco Networking Academy",
+      year: "2024",
+      image: "/certificates/javascript-essential-1.png",
+      en: "JavaScript Essential 1",
+      vi: "JavaScript Essential 1",
+    },
+    {
+      id: "cisco2",
+      name: "JavaScript Essential 2",
+      issuer: "Cisco Networking Academy",
+      year: "2024",
+      image: "/certificates/javascript-essential-2.png",
+      en: "JavaScript Essential 2",
+      vi: "JavaScript Essential 2",
+    },
+    {
+      id: "cisco3",
+      name: "Networking Basics",
+      issuer: "Cisco Networking Academy",
+      year: "2024",
+      image: "/certificates/networking-basics.png",
+      en: "Networking Basics",
+      vi: "Networking Basics",
+    },
+  ],
+  projects: [
+    {
+      id: "3man-realestate",
+      name_en: "3MAN Real Estate Platform",
+      name_vi: "Nền tảng Bất động sản 3MAN",
+      tagline_en: "Map-centric real estate discovery & analysis",
+      tagline_vi: "Nền tảng bất động sản tập trung vào bản đồ & phân tích dữ liệu không gian",
+      image: "/bdshome.png",
+      videoUrl: "https://www.youtube.com/embed/BhdJwbUWNnc?si=5gKxb-rnE4TgEtJx",
+      period: "03/2025 - 12/2025",
+      github: "https://github.com/ThaiThienThuan/DACS-BDSTC",
+      type_en: "Capstone Project",
+      type_vi: "Đồ án cơ sở",
+      description_en: `This is a full-stack real estate platform centered on geospatial experiences, enabling users to discover and evaluate properties through interactive map layers, boundary analysis, nearby POI search, and routing workflows. The architecture combines React and Google Maps/OpenStreetMap services on the frontend with Node.js/Express and MySQL on the backend, complemented by JWT security, Socket.IO real-time capabilities, OAuth, and MoMo payment callback handling.`,
+      description_vi: `Đây là một nền tảng web bất động sản full-stack, trọng tâm vào bản đồ và dữ liệu không gian để người dùng tìm kiếm, phân tích và tương tác với bất động sản theo khu vực. Hệ thống sử dụng React + Google Maps + OSM services ở frontend và Node.js/Express + MySQL ở backend, tích hợp thêm JWT, Socket.IO, OAuth và MoMo callback để hoàn thiện chuỗi nghiệp vụ thực tế.`,
+      highlights_en: [
+        "Architected a map-centric real-estate platform, building GIS search/overlay/routing flows with React + Google Maps + OSM services",
+        "Engineered end-to-end property lifecycle APIs (create/read/update/delete/view/search) using Express + MySQL",
+        "Implemented secure authentication and access control with JWT middleware and Google OAuth",
+        "Designed recommendation, favorites, and user-profile workflows with token-based authorization",
+        "Integrated payment upgrade flow via MoMo (HMAC signature, callback reconciliation)",
+        "Structured the product into modular architecture with scalable component library",
+      ],
+      highlights_vi: [
+        "Thiết kế kiến trúc nền tảng web bất động sản full-stack tập trung vào trải nghiệm bản đồ và dữ liệu không gian",
+        "Phụ trách thiết kế kiến trúc và triển khai các module lõi của hệ thống bất động sản",
+        "Xây dựng với React + Google Maps/OpenStreetMap (frontend) và Node.js/Express + MySQL (backend)",
+        "Tích hợp JWT, Socket.IO, OAuth, và MoMo callback cho tính năng bảo mật và realtime",
+        "Thiết kế quy trình thanh toán, yêu thích và hồ sơ người dùng",
+        "Tối ưu truy vấn tìm kiếm/lọc/sắp xếp/phân trang",
+      ],
+      stats: {
+        frontend_components: 44,
+        backend_modules: 12,
+        endpoints: 54,
+        poi_types: 15,
+        frontend_routes: 11,
+      },
+      tech: ["React", "Node.js", "Express", "MySQL", "Google Maps API", "JWT", "Socket.IO", "OAuth", "MoMo", "Tailwind CSS"],
+    },
+    {
+      id: "lory-reading-app",
+      name_en: "Lory Community Reading App",
+      name_vi: "Ứng dụng đọc truyện cộng đồng Lory",
+      tagline_en: "Cross-platform manga reading & community platform",
+      tagline_vi: "Nền tảng đọc truyện và cộng đồng đa nền tảng",
+      image: "/flutterhome.png",
+      period: "10/2025 - 11/2025",
+      github: "https://github.com/ThaiThienThuan/Lory",
+      type_en: "Mobile Project",
+      type_vi: "Đồ án mobile",
+      description_en: `This project is a cross-platform Flutter manga-reading and social community application integrated with Firebase (Auth/Firestore/Storage), Cloudinary. The design includes reading-session tracking with a 24-hour anti-spam view policy and a 90-day cleanup strategy. The architecture demonstrates strong product thinking, rapid prototyping capability, and a practical foundation for scaling from prototype to production.`,
+      description_vi: `Đây là dự án Flutter đa nền tảng cho hệ sinh thái đọc truyện và cộng đồng người dùng, tích hợp Firebase (Auth/Firestore/Storage), Cloudinary. Thiết kế định hình rõ logic đọc truyện (track session, chống spam lượt xem 24h, cleanup dữ liệu cũ 90 ngày) và kiến trúc service layer để hệ thống có khả năng mở rộng.`,
+      highlights_en: [
+        "Architected the end-to-end app flow and module routing in a multi-screen Flutter product",
+        "Designed an early full-coverage frontend prototype for key user journeys (discovery, reading, social, profile, upload)",
+        "Defined product logic for reading-session tracking with anti-spam view counting (24h dedup) and history lifecycle cleanup (90-day policy)",
+        "Structured a scalable service-layer blueprint (Auth/Firestore/Storage/Cloudinary + external content ingestion)",
+        "Planned data seeding and test-data strategy, accelerating UI/flow validation before production data readiness",
+      ],
+      highlights_vi: [
+        "Thiết kế hệ thống và luồng tương tác tổng thể cho ứng dụng Flutter đa màn hình",
+        "Tạo frontend nháp/prototype sớm để chốt luồng sản phẩm",
+        "Định nghĩa các rule nghiệp vụ quan trọng như tracking session đọc, chống spam lượt xem 24h",
+        "Cleanup dữ liệu cũ 90 ngày, cùng kiến trúc service layer tích hợp Firebase",
+        "Tích hợp Cloudinary cho media pipeline",
+        "Thiết kế hệ thống đa theme (Dark/Light) và bản địa hóa VI/EN",
+      ],
+      stats: {
+        screens: 26,
+        services: 10,
+        models: 10,
+        dart_files: 54,
+        sample_data: 10,
+      },
+      tech: ["Flutter", "Firebase", "Firestore", "Cloudinary", "Google Sign-In", "Dart", "Material UI", "Easy Localization"],
+    },
+  ],
+  about: {
+    characteristics_en: [
+      {
+        title: "Problem Solver",
+        description: "I approach challenges methodically, breaking complex problems into manageable modules and designing scalable solutions that grow with your product.",
+      },
+      {
+        title: "Team Collaborator",
+        description: "I value clear communication and documentation. Early prototypes and defined architecture help teammates move faster and reduce dependency friction.",
+      },
+      {
+        title: "Continuous Learner",
+        description: "Technology evolves rapidly. I stay curious about emerging patterns, tools, and best practices—from system design to new frameworks.",
+      },
+    ],
+    characteristics_vi: [
+      {
+        title: "Giải quyết vấn đề",
+        description: "Tôi tiếp cận thách thức một cách có phương pháp, chia nhỏ các vấn đề phức tạp thành các module quản lý được và thiết kế các giải pháp có khả năng mở rộng.",
+      },
+      {
+        title: "Cộng tác trong nhóm",
+        description: "Tôi coi trọng giao tiếp rõ ràng và tài liệu. Các bản nháp sớm và kiến trúc được xác định rõ giúp các đồng đội hoạt động nhanh hơn.",
+      },
+      {
+        title: "Học hỏi liên tục",
+        description: "Công nghệ phát triển nhanh chóng. Tôi luôn tò mò về các mô hình, công cụ và thực hành tốt nhất mới nhất.",
+      },
+    ],
+    career_goal_en:
+      "I aim to develop along a Full-stack Web Developer trajectory, eventually expanding into Mobile and DevOps. My long-term goal is to build and operate end-to-end products independently.",
+    career_goal_vi:
+      "Mong muốn phát triển theo lộ trình Full-stack Web Developer, sau đó mở rộng sang Mobile và DevOps, hướng tới khả năng tự xây dựng và vận hành sản phẩm end-to-end.",
+  },
+};
+
+export type PortfolioData = typeof portfolioData;

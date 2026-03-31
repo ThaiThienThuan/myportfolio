@@ -13,10 +13,8 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  // Updated metadata for portfolio
-  title: "THÁI THIÊN THUẬN | Network Programmer",
-  description: "Portfolio of THÁI THIÊN THUẬN - Web Developer & Network Programming Specialist",
-  generator: "v0.app",
+  title: "THÁI THIÊN THUẬN ",
+  description: "Portfolio of THÁI THIÊN THUẬN",
   icons: {
     icon: [
       {
@@ -36,15 +34,16 @@ export const metadata: Metadata = {
   },
 }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+
+export default async  function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en">
       <body className={`${jetbrainsMono.className} font-mono antialiased`}>
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
+        <ThemeProvider
+          attribute="class"
+          enableSystem={false}
+          disableTransitionOnChange
+        >
           <I18nProvider>
             <LayoutWrapper>{children}</LayoutWrapper>
           </I18nProvider>

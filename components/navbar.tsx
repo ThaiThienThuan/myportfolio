@@ -17,8 +17,10 @@ export function Navbar() {
 
   const navItems = [
     { name: t("nav.home"), href: "/" },
+    { name: t("terminal.projects"), href: "/projects" },
+    { name: language === "vi" ? "CV" : "Resume", href: "/resume" },
+    { name: t("certs.title"), href: "/certificates" },
     { name: t("nav.about"), href: "/about" },
-    { name: t("nav.terminal"), href: "/terminal" },
     { name: t("nav.blog"), href: "/blog" },
     { name: t("nav.contact"), href: "/contact" },
   ]

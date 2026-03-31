@@ -1,8 +1,7 @@
 "use client"
 
-import { useEffect, useRef } from "react"
+import { useEffect, useRef} from "react"
 import { useTheme } from "next-themes"
-
 interface Line {
   x: number
   y: number
@@ -30,14 +29,14 @@ interface Node {
   connections: number[]
 }
 
-export function CircuitBackground() {
+export default function CircuitBackground() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
-  const { theme } = useTheme()
+  const { theme: currentTheme } = useTheme()
   const linesRef = useRef<Line[]>([])
   const pulsesRef = useRef<Pulse[]>([])
   const nodesRef = useRef<Node[]>([])
   const nextIdRef = useRef(0)
-
+  
   useEffect(() => {
     const canvas = canvasRef.current
     if (!canvas) return
@@ -62,7 +61,7 @@ export function CircuitBackground() {
       pulsesRef.current = []
       nodesRef.current = []
       nextIdRef.current = 0
-      const isDark = theme === "dark"
+      const isDark = currentTheme  === "dark"
       const color = isDark ? "#00FFFF" : "#333333"
 
       for (let i = 0; i < lineCount; i++) {
@@ -215,7 +214,7 @@ export function CircuitBackground() {
     }
 
     const draw = () => {
-      const isDark = theme === "dark"
+      const isDark = currentTheme  === "dark"
 
       ctx.clearRect(0, 0, canvas.width, canvas.height)
 
@@ -303,13 +302,13 @@ export function CircuitBackground() {
       window.removeEventListener("resize", resizeCanvas)
       cancelAnimationFrame(animationFrameId)
     }
-  }, [theme])
-
+  }, [currentTheme ])
+  
   return (
     <canvas
       ref={canvasRef}
       className="fixed inset-0 z-0 pointer-events-none"
-      style={{ filter: theme === "dark" ? "blur(0.5px)" : "none" }}
+      style={{ filter: currentTheme  === "dark" ? "blur(0.5px)" : "none" }}
     />
   )
 }

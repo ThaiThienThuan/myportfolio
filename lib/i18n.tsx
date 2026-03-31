@@ -90,7 +90,65 @@ const translations: Translation = {
 
   // Footer
   "footer.stable": { vi: "[HỆ_THỊN_ỔN_ĐỊNH]", en: "[SYSTEM_STABLE]" },
-  "footer.deployment": { vi: "TRIỂN_KHAI_v0_HOẠT_ĐỘNG // NODE_VN_HCM", en: "v0_DEPLOYMENT_ACTIVE // NODE_VN_HCM" },
+  "footer.deployment": { vi: "TRIỂN_KHAI_HOẠT_ĐỘNG // NODE_VN_HCM", en: "DEPLOYMENT_ACTIVE // NODE_VN_HCM" },
+
+  // Projects Page
+  "projects.viewProject": { vi: "Xem Chi Tiết", en: "View Details" },
+  "projects.viewDemo": { vi: "Xem Demo", en: "Watch Demo" },
+  "projects.tech": { vi: "Công Nghệ", en: "Technologies" },
+  "projects.period": { vi: "Thời Gian", en: "Period" },
+
+  // Resume Page
+  "resume.title": { vi: "CV / Hồ Sơ", en: "Resume / CV" },
+  "resume.downloadEn": { vi: "Tải CV (Tiếng Anh)", en: "Download CV (English)" },
+  "resume.downloadVi": { vi: "Tải CV (Tiếng Việt)", en: "Download CV (Vietnamese)" },
+  "resume.skills": { vi: "Kỹ Năng", en: "Skills" },
+  "resume.education": { vi: "Học Vấn", en: "Education" },
+  "resume.certificates": { vi: "Chứng Chỉ", en: "Certificates" },
+  "resume.projects": { vi: "Dự Án", en: "Projects" },
+  "resume.frontend": { vi: "Frontend", en: "Frontend" },
+  "resume.backend": { vi: "Backend", en: "Backend" },
+  "resume.database": { vi: "Cơ Sở Dữ Liệu", en: "Database" },
+  "resume.tools": { vi: "Công Cụ", en: "Tools" },
+  "resume.integrations": { vi: "Tích Hợp", en: "Integrations" },
+
+  // Certificates
+  "certs.title": { vi: "Chứng Chỉ", en: "Certificates" },
+  "certs.viewFullsize": { vi: "Xem Toàn Bộ", en: "View Fullscreen" },
+  "certs.listeningReading": { vi: "Nghe & Đọc", en: "Listening & Reading" },
+  "certs.validUntil": { vi: "Có hiệu lực đến", en: "Valid until" },
+  "certs.listeningScore": { vi: "Điểm Nghe", en: "Listening Score" },
+  "certs.readingScore": { vi: "Điểm Đọc", en: "Reading Score" },
+  "certs.totalScore": { vi: "Tổng Điểm", en: "Total Score" },
+
+  // Blog
+  "blog.allPosts": { vi: "Tất cả bài viết", en: "All Posts" },
+  "blog.javascript": { vi: "JavaScript & Dự Án", en: "JavaScript & Projects" },
+  "blog.experience": { vi: "Chia Sẻ Kinh Nghiệm", en: "Sharing Experience" },
+  "blog.search": { vi: "Tìm kiếm bài viết...", en: "Search posts..." },
+  "blog.noPosts": { vi: "Không tìm thấy bài viết", en: "No posts found" },
+  "blog.noResults": { vi: "Không có kết quả tìm kiếm", en: "No search results" },
+
+  // Achievements
+  "achievements.components": { vi: "Component Frontend", en: "Frontend Components" },
+  "achievements.backendModules": { vi: "Module Backend", en: "Backend Modules" },
+  "achievements.endpoints": { vi: "API Endpoint", en: "API Endpoints" },
+  "achievements.poiTypes": { vi: "Loại POI", en: "POI Types" },
+  "achievements.screens": { vi: "Màn Hình", en: "Screens" },
+  "achievements.services": { vi: "Service", en: "Services" },
+
+  // Social
+  "social.github": { vi: "GitHub", en: "GitHub" },
+  "social.linkedin": { vi: "LinkedIn", en: "LinkedIn" },
+  "social.email": { vi: "Email", en: "Email" },
+  "social.zalo": { vi: "Zalo", en: "Zalo" },
+  "social.phone": { vi: "Điện Thoại", en: "Phone" },
+
+  // Common
+  "common.loading": { vi: "Đang tải...", en: "Loading..." },
+  "common.close": { vi: "Đóng", en: "Close" },
+  "common.back": { vi: "Quay lại", en: "Back" },
+  "common.viewMore": { vi: "Xem thêm", en: "View more" },
 }
 
 interface I18nContextType {

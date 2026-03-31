@@ -57,13 +57,11 @@ export default function TerminalPage() {
   ]
 
   const skills = [
-    { name: "JavaScript/TypeScript", level: 85, nameVi: "JavaScript/TypeScript" },
-    { name: "React & Next.js", level: 80, nameVi: "React & Next.js" },
-    { name: "Node.js & Express", level: 80, nameVi: "Node.js & Express" },
-    { name: "MySQL & Database", level: 75, nameVi: "MySQL & Database" },
-    { name: "Responsive Design", level: 82, nameVi: "Thiết kế Responsive" },
-    { name: "Git & Version Control", level: 78, nameVi: "Git & Quản lý Phiên bản" },
-    { name: "Python", level: 70, nameVi: "Python" },
+    { name: "JavaScript", level: 80, nameVi: "JavaScript" },
+    { name: "React & Next.js", level: 75, nameVi: "React & Next.js" },
+    { name: "Node.js & Express", level: 75, nameVi: "Node.js & Express" },
+    { name: "MySQL", level: 75, nameVi: "MySQL" },
+    { name: "Git & Version Control", level: 70, nameVi: "Git & Quản lý Phiên bản" },
     { name: "Problem Solving", level: 85, nameVi: "Giải quyết vấn đề" },
   ]
 

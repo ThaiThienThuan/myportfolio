@@ -1,15 +1,16 @@
-import type { ReactNode } from "react"
+import type { ReactNode, HTMLAttributes } from "react"
 import { cn } from "@/lib/utils"
 
-interface ContentFrameProps {
+interface ContentFrameProps extends HTMLAttributes<HTMLDivElement> {
   children: ReactNode
   className?: string
   variant?: "default" | "highlight" | "minimal"
 }
 
-export function ContentFrame({ children, className, variant = "default" }: ContentFrameProps) {
+export function ContentFrame({ children, className, variant = "default", ...props }: ContentFrameProps) {
   return (
     <div
+      {...props}
       className={cn(
         "relative",
         variant === "default" && "border border-primary/20 bg-background/80 backdrop-blur-sm p-6",
@@ -18,13 +19,11 @@ export function ContentFrame({ children, className, variant = "default" }: Conte
         className,
       )}
     >
-      {/* Corner accents */}
       <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-primary" />
       <div className="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-primary" />
       <div className="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-primary" />
       <div className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-primary" />
 
-      {/* Content with higher z-index than background */}
       <div className="relative z-10">{children}</div>
     </div>
   )
